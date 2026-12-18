@@ -84,6 +84,7 @@ coveralls==3.3.1
     # via misago
 cryptography==41.0.7
     # via
+    #   django-anymail
     #   misago
     #   social-auth-core
 defusedxml==0.8.0rc2
@@ -258,7 +259,7 @@ responses==0.24.1
     # via misago
 ruff==0.1.8
     # via misago
-sentry-sdk==1.39.1
+sentry-sdk==1.45.1
     # via -r requirements.in
 six==1.16.0
     # via
